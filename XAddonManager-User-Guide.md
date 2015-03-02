@@ -1,24 +1,22 @@
-# XAddonManager User Guide
-
 XAddonManager (XAM) has been designed to be easy to use, but this page gives a quick run-through of its features and how to use them.
 
-## Download and Install
+# Download and Install
 
 The application is distributed as a zip archive for Mac and PC and a gzipped tarball for Linux.  Click the download link for your platform (Mac / Linux / Windows) on the home page of this site to start the download.  After you've downloaded it, you will need to uncompress the file and there are a number of different utilities that will do this.
 
-### Mac
+## Mac
 
 An unzipping utility is included in all recent versions of the Mac Operating System, so you should be able to just double-click the downloaded zip archive.
 
-### Windows
+## Windows
 
 An unzipping utility is included in all recent versions of the Windows Operating System, so you should be able to right-click the downloaded zip archive and select **Extract All…**.  On older versions of Windows, you will need a utility such as [WinZip](http://www.winzip.com).  Right-click the downloaded file and select **WinZip -> Extract to here**.
 
-### Linux
+## Linux
 
 There will be a utility included with your distro for extracting gzipped tarballs.
 
-## First Run
+# First Run
 
 The first time you run XAM, the software will ask you to locate your X-Plane folder.  In Windows, this is likely to be `C:\Program Files\X-Plane` or `C:\Program Files\X-System` or similar. On the Mac, it is likely to be `X-Plane` or `X-System` in your `Applications` folder. Note that the X-Plane folder may have the version appended (e.g. `X-Plane 8.50`).  If you choose a folder that XAM doesn't think is an X-Plane folder, you will get a warning and be asked to choose another folder. 
 
@@ -26,13 +24,13 @@ XAM will remember the folder you choose for the next time you run the applicatio
 
 Once you have selected a valid X-Plane folder, XAM will load up the main window.
 
-## Main Window
+# Main Window
 
 At the top of the main window, the currently set X-Plane folder is displayed and alongside this is a button to allow you to choose a different folder.  This is useful if you have several installations of X-Plane on the same computer and you want to switch between them.
 
 Beneath this is the main area of the window, organised into either 3 or 4 tabs depending on what you have installed in your particular version of X-Plane.  The four tabs are titled **Custom Scenery Packages**, **Plugins**, **Aircraft** and **CSLs**, but the CSLs tab may not appear, see below for a description of CSLs.
 
-### Custom Scenery Packages
+## Custom Scenery Packages
 
 ![Scenery Packages Tab Screenshot](https://raw.githubusercontent.com/wiki/aussig/XAddonManager/images/Scenery Packages.png)
 
@@ -60,7 +58,7 @@ Between the list and the map there is a key to the columns in the list and three
 
 In addition, if a scenery package includes airports, it will have a fold-down control to the left of its name.  Opening this allows you to view the airports contained within the package. 
 
-### Plugins
+## Plugins
 
 ![Plugins Tab Screenshot](https://raw.githubusercontent.com/wiki/aussig/XAddonManager/images/Plugins.png)
 
@@ -80,7 +78,7 @@ Beneath the list there are three buttons, titled **Install...**, **Delete...** a
 
 If you have [Sandy Barbour's PythonInterface plugin](http://www.xpluginsdk.org/python_interface_downloads.htm) installed then it will have a fold-down control to the left of it's name.  Opening this allows you to view the installed Python scripts.
 
-### Aircraft
+## Aircraft
 
 ![Aircraft Tab Screenshot](https://raw.githubusercontent.com/wiki/aussig/XAddonManager/images/Aircraft.png)
 
@@ -103,7 +101,7 @@ Beneath the list there are three buttons, titled **Install...**, **Delete...** a
 1 XAM will ask you to locate the zip file, so navigate to where you downloaded it and select it
 1 XAM will unzip the file and examine it to check whether it really is an aircraft.  If it fails this check, a warning message will appear, otherwise the aircraft will be installed and the list will refresh
 
-### CSLs
+## CSLs
 
 ![CSLs Tab Screenshot](https://raw.githubusercontent.com/wiki/aussig/XAddonManager/images/CSLs.png)
 
