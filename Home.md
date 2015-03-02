@@ -38,15 +38,16 @@ Beneath this is the main area of the window, organised into either 3 or 4 tabs d
 
 This is the tab that is always first selected when you launch XAM.  At the top is displayed a list of all your Custom Scenery Packages, and at the bottom these scenery packages are plotted on a world map.  The list also contains a number of additional columns, which show extra information about each Scenery Package.  The information in the columns is as follows:
 
-|| **Column Title** || **Description** ||
-|| Name || This is the name of the scenery package and is taken from the folder name of the package on your disk ||
-|| L || If a tick appears in this column, the scenery package contains a library of scenery objects.  For further information on X-Plane scenery libraries, here's a good [Tutorial by Jonathan Harris](http://www.marginal.org.uk/x-planescenery/library_tutorial/index.html). ||
-|| ES || If a tick appears in this column, the package contains scenery for a part of the Earth.  ||
-|| MS || If a tick appears in this column, the package contains scenery for a part of Mars.  ||
-|| EA || If a tick appears in this column, the package contains airport layout(s) for Earth. ||
-|| MA || If a tick appears in this column, the package contains airport layout(s) for Mars. ||
-|| Plot || If a tick appears in this column, the package will be plotted on the world map in XAM.  **This doesn't affect X-Plane at all**, but can be useful to hide certain scenery packages that cover large areas of the map in XAM. ||
-|| Enable || If a tick appears in this column, the package will load in X-Plane.  **If unchecked, the package will not be loaded in X-Plane**.  When you uncheck the 'Enable' checkbox, XAM will move the scenery package on disk into a folder titled 'Custom Scenery (disabled), located in your X-Plane folder. || 
+| Column Title | Description |
+---------------|--------------
+| Name | This is the name of the scenery package and is taken from the folder name of the package on your disk |
+| L | If a tick appears in this column, the scenery package contains a library of scenery objects.  For further information on X-Plane scenery libraries, here's a good [Tutorial by Jonathan Harris](http://www.marginal.org.uk/x-planescenery/library_tutorial/index.html). |
+| ES | If a tick appears in this column, the package contains scenery for a part of the Earth.  |
+| MS | If a tick appears in this column, the package contains scenery for a part of Mars.  |
+| EA | If a tick appears in this column, the package contains airport layout(s) for Earth. |
+| MA | If a tick appears in this column, the package contains airport layout(s) for Mars. |
+| Plot | If a tick appears in this column, the package will be plotted on the world map in XAM.  **This doesn't affect X-Plane at all**, but can be useful to hide certain scenery packages that cover large areas of the map in XAM. |
+| Enable | If a tick appears in this column, the package will load in X-Plane.  **If unchecked, the package will not be loaded in X-Plane**.  When you uncheck the 'Enable' checkbox, XAM will move the scenery package on disk into a folder titled 'Custom Scenery (disabled), located in your X-Plane folder. |
 
 Enabled scenery packages are plotted on the map in green and disabled packages are plotted in red. When you click a package in the list, it will be highlighted on the map using a colour animation.  You can also click on the map and the nearest package to your click will be selected in the list.
 
@@ -65,9 +66,10 @@ In addition, if a scenery package includes airports, it will have a fold-down co
 
 The entire Plugins tab consists of a list of all X-Plane plugins.  XAM looks for plugins in the `Resources/plugins` subfolder inside your X-Plane folder.  The list contains two columns, as follows:
 
-|| **Column Title** || **Description** ||
-|| Name || This is the name of the plugin.  There are a number of ways that a plugin can be packaged on disk, so this name may be taken either from the plugin filename or the folder containing the plugin.  See [PluginsAndXAM this page] for a more in-depth description of how XAM processes the plugins folder.  ||
-|| Enable || If a tick appears in this column, the plugin will load in X-Plane.  **If unchecked, the plugin will not be loaded in X-Plane**.  When you uncheck the 'Enable' checkbox, XAM will move the plugin on disk into a folder titled 'plugins (disabled), located in the `Resources` folder inside your X-Plane folder. ||
+| Column Title | Description |
+|--------------|-------------|
+| Name | This is the name of the plugin.  There are a number of ways that a plugin can be packaged on disk, so this name may be taken either from the plugin filename or the folder containing the plugin.  See [PluginsAndXAM this page] for a more in-depth description of how XAM processes the plugins folder.  |
+| Enable | If a tick appears in this column, the plugin will load in X-Plane.  **If unchecked, the plugin will not be loaded in X-Plane**.  When you uncheck the 'Enable' checkbox, XAM will move the plugin on disk into a folder titled 'plugins (disabled), located in the `Resources` folder inside your X-Plane folder. |
 
 Beneath the list there are three buttons, titled **Install...**, **Delete...** and **All**.  The **All** button allows you to quickly enable or disable all your plugins at once.  The **Delete...** button becomes available when you have a plugin selected and when clicked, after a confirmation, it will delete that plugin.  The **Install...** button is used to install a plugin you have downloaded from the Internet.  For example, from the [Download Manager at X-Plane.org](http://forums.x-plane.org/index.php?autocom=downloads).  To install a new plugin, do the following:
 
@@ -84,14 +86,15 @@ If you have [Sandy Barbour's PythonInterface plugin](http://www.xpluginsdk.org/p
 
 The aircraft panel works a little differently to the others, because the X-Plane aircraft folder is hierarchical and aircraft can be stored at any level.  To allow navigation of this hierarchy, folders are displayed with either a disclosure triangle (Mac) or +/- control (Linux / Windows).  Click this to open the folder and see its contents.  There are a number of additional columns, which show extra information about each Aircraft.  The information in the columns is as follows:
 
-|| **Column Title** || **Description** ||
-|| Name || This is the name of the aircraft and is taken from the folder name on disk.  ||
-|| 3D || If a tick appears in this column, the aircraft contains a 3d panel. ||
-|| A || If a tick appears in this column, the aircraft contains custom airfoils. ||
-|| S || If a tick appears in this column, the aircraft contains custom sounds. ||
-|| W || If a tick appears in this column, the aircraft contains custom weapon objects. ||
-|| P || If a tick appears in this column, the aircraft contains a plugin. ||
-|| G || If a tick appears in this column, the aircraft is [Goodway](http://www.xpgoodway.com) enabled. ||
+| Column Title | Description |
+|--------------|-------------|
+| Name | This is the name of the aircraft and is taken from the folder name on disk.  |
+| 3D | If a tick appears in this column, the aircraft contains a 3d panel. |
+| A | If a tick appears in this column, the aircraft contains custom airfoils. |
+| S | If a tick appears in this column, the aircraft contains custom sounds. |
+| W | If a tick appears in this column, the aircraft contains custom weapon objects. |
+| P | If a tick appears in this column, the aircraft contains a plugin. |
+| G | If a tick appears in this column, the aircraft is [Goodway](http://www.xpgoodway.com) enabled. |
 
 Beneath the list there are three buttons, titled **Install...**, **Delete...** and **New Folder...**.  The **Delete...** button becomes available when you have an aircraft selected and when clicked, after a confirmation, it will delete that aircraft.  The **New Folder...** button is enabled when you have a folder selected and when clicked, you will be asked for the name of the folder you wish to create. The folder will be created inside the folder you had selected. The **Install...** button is enabled when you have a folder selected and it is used to install an aircraft you have downloaded from the Internet.  For example, from the [Download Manager at X-Plane.org](http://forums.x-plane.org/index.php?autocom=downloads).  To install a new aircraft, do the following:
 
@@ -106,9 +109,10 @@ Beneath the list there are three buttons, titled **Install...**, **Delete...** a
 
 CSL (Common Shared Library) packages are collections of aircraft used when flying online, to allow the correct display of other people's aircraft.  This panel will only appear if you have the [http://xivap.linuxpunk.org/index.php/Download X-Ivap X-Plane plugin] installed.  The list contains two columns, as follows:
 
-|| **Column Title** || **Description** ||
-|| Name || This is the name of the CSL collection and is taken from the folder name of the collection on disk  ||
-|| Enable || If a tick appears in this column, the collection will be enabled the next time you load X-Plane.  **If unchecked, this CSL collection will not be loaded in X-Plane**.  When you uncheck the 'Enable' checkbox, XAM will move the CSL folder on disk into a folder titled 'CSLs (disabled), located in the `Resources/plugins/X-Ivap Resources` folder inside your X-Plane folder. ||
+| Column Title | Description |
+|--------------|-------------|
+| Name | This is the name of the CSL collection and is taken from the folder name of the collection on disk |
+| Enable | If a tick appears in this column, the collection will be enabled the next time you load X-Plane.  **If unchecked, this CSL collection will not be loaded in X-Plane**.  When you uncheck the 'Enable' checkbox, XAM will move the CSL folder on disk into a folder titled 'CSLs (disabled), located in the `Resources/plugins/X-Ivap Resources` folder inside your X-Plane folder. |
 
 Beneath the list there are three buttons, titled **Install...**, **Delete...** and **All**.  The **All** button allows you to quickly enable or disable all your CSLs at once.  The **Delete...** button becomes available when you have a CSL selected and when clicked, after a confirmation, it will delete that CSL.  The **Install...** button is used to install a CSL you have downloaded from the Internet.  For example, from the [Download Manager at X-Plane.org](http://forums.x-plane.org/index.php?autocom=downloads).  To install a new CSL, do the following:
 
