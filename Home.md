@@ -34,7 +34,7 @@ Beneath this is the main area of the window, organised into either 3 or 4 tabs d
 
 ### Custom Scenery Packages
 
-![Scenery Packages Tab Screenshot](http://xaddonmanager.googlecode.com/svn/wiki/Scenery%20Packages.png)
+![Scenery Packages Tab Screenshot](https://raw.githubusercontent.com/wiki/aussig/XAddonManager/images/Scenery Packages.png)
 
 This is the tab that is always first selected when you launch XAM.  At the top is displayed a list of all your Custom Scenery Packages, and at the bottom these scenery packages are plotted on a world map.  The list also contains a number of additional columns, which show extra information about each Scenery Package.  The information in the columns is as follows:
 
@@ -61,7 +61,7 @@ In addition, if a scenery package includes airports, it will have a fold-down co
 
 ### Plugins
 
-![Plugins Tab Screenshot](http://xaddonmanager.googlecode.com/svn/wiki/Plugins.png)
+![Plugins Tab Screenshot](https://raw.githubusercontent.com/wiki/aussig/XAddonManager/images/Plugins.png)
 
 The entire Plugins tab consists of a list of all X-Plane plugins.  XAM looks for plugins in the `Resources/plugins` subfolder inside your X-Plane folder.  The list contains two columns, as follows:
 
@@ -80,7 +80,7 @@ If you have [Sandy Barbour's PythonInterface plugin](http://www.xpluginsdk.org/p
 
 ### Aircraft
 
-![Aircraft Tab Screenshot](http://xaddonmanager.googlecode.com/svn/wiki/Aircraft.png)
+![Aircraft Tab Screenshot](https://raw.githubusercontent.com/wiki/aussig/XAddonManager/images/Aircraft.png)
 
 The aircraft panel works a little differently to the others, because the X-Plane aircraft folder is hierarchical and aircraft can be stored at any level.  To allow navigation of this hierarchy, folders are displayed with either a disclosure triangle (Mac) or +/- control (Linux / Windows).  Click this to open the folder and see its contents.  There are a number of additional columns, which show extra information about each Aircraft.  The information in the columns is as follows:
 
@@ -102,7 +102,7 @@ Beneath the list there are three buttons, titled **Install...**, **Delete...** a
 
 ### CSLs
 
-![CSLs Tab Screenshot](http://xaddonmanager.googlecode.com/svn/wiki/CSLs.png)
+![CSLs Tab Screenshot](https://raw.githubusercontent.com/wiki/aussig/XAddonManager/images/CSLs.png)
 
 CSL (Common Shared Library) packages are collections of aircraft used when flying online, to allow the correct display of other people's aircraft.  This panel will only appear if you have the [http://xivap.linuxpunk.org/index.php/Download X-Ivap X-Plane plugin] installed.  The list contains two columns, as follows:
 
