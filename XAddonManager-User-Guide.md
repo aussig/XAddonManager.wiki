@@ -51,10 +51,10 @@ Enabled scenery packages are plotted on the map in green and disabled packages a
 
 Between the list and the map there is a key to the columns in the list and three other buttons, titled **Install...**, **Delete...** and **All**.  The **All** button allows you to quickly enable or disable all your scenery packages at once.  The **Delete...** button becomes available when you have a scenery package selected and when clicked, after a confirmation, it will delete that package.  The **Install...** button is used to install a scenery package you have downloaded from the Internet.  For example, from the [Download Manager at X-Plane.org](http://forums.x-plane.org/index.php?autocom=downloads).  To install a new scenery package, do the following:
 
-1 Download the zip file containing the scenery package
-1 In XAM, click **Install...** on the Custom Scenery Packages screen
-1 XAM will ask you to locate the zip file, so navigate to where you downloaded it and select it
-1 XAM will unzip the file and examine it to check whether it really is a scenery package.  If it fails this check, a warning message will appear, otherwise the package will be installed and the list will refresh
+1. Download the zip file containing the scenery package
+1. In XAM, click **Install...** on the Custom Scenery Packages screen
+1. XAM will ask you to locate the zip file, so navigate to where you downloaded it and select it
+1. XAM will unzip the file and examine it to check whether it really is a scenery package.  If it fails this check, a warning message will appear, otherwise the package will be installed and the list will refresh
 
 In addition, if a scenery package includes airports, it will have a fold-down control to the left of its name.  Opening this allows you to view the airports contained within the package. 
 
@@ -71,10 +71,10 @@ The entire Plugins tab consists of a list of all X-Plane plugins.  XAM looks for
 
 Beneath the list there are three buttons, titled **Install...**, **Delete...** and **All**.  The **All** button allows you to quickly enable or disable all your plugins at once.  The **Delete...** button becomes available when you have a plugin selected and when clicked, after a confirmation, it will delete that plugin.  The **Install...** button is used to install a plugin you have downloaded from the Internet.  For example, from the [Download Manager at X-Plane.org](http://forums.x-plane.org/index.php?autocom=downloads).  To install a new plugin, do the following:
 
-1 Download the zip file containing the plugin
-1 In XAM, click **Install...** on the Plugins screen
-1 XAM will ask you to locate the zip file, so navigate to where you downloaded it and select it
-1 XAM will unzip the file and examine it to check whether it really is a plugin.  If it fails this check, a warning message will appear, otherwise the plugin will be installed and the list will refresh
+1. Download the zip file containing the plugin
+1. In XAM, click **Install...** on the Plugins screen
+1. XAM will ask you to locate the zip file, so navigate to where you downloaded it and select it
+1. XAM will unzip the file and examine it to check whether it really is a plugin.  If it fails this check, a warning message will appear, otherwise the plugin will be installed and the list will refresh
 
 If you have [Sandy Barbour's PythonInterface plugin](http://www.xpluginsdk.org/python_interface_downloads.htm) installed then it will have a fold-down control to the left of it's name.  Opening this allows you to view the installed Python scripts.
 
@@ -96,10 +96,10 @@ The aircraft panel works a little differently to the others, because the X-Plane
 
 Beneath the list there are three buttons, titled **Install...**, **Delete...** and **New Folder...**.  The **Delete...** button becomes available when you have an aircraft selected and when clicked, after a confirmation, it will delete that aircraft.  The **New Folder...** button is enabled when you have a folder selected and when clicked, you will be asked for the name of the folder you wish to create. The folder will be created inside the folder you had selected. The **Install...** button is enabled when you have a folder selected and it is used to install an aircraft you have downloaded from the Internet.  For example, from the [Download Manager at X-Plane.org](http://forums.x-plane.org/index.php?autocom=downloads).  To install a new aircraft, do the following:
 
-1 Download the zip file containing the aircraft
-1 In XAM, select the folder you want to install the aircraft in and click **Install...**
-1 XAM will ask you to locate the zip file, so navigate to where you downloaded it and select it
-1 XAM will unzip the file and examine it to check whether it really is an aircraft.  If it fails this check, a warning message will appear, otherwise the aircraft will be installed and the list will refresh
+1. Download the zip file containing the aircraft
+1. In XAM, select the folder you want to install the aircraft in and click **Install...**
+1. XAM will ask you to locate the zip file, so navigate to where you downloaded it and select it
+1. XAM will unzip the file and examine it to check whether it really is an aircraft.  If it fails this check, a warning message will appear, otherwise the aircraft will be installed and the list will refresh
 
 ## CSLs
 
@@ -114,9 +114,9 @@ CSL (Common Shared Library) packages are collections of aircraft used when flyin
 
 Beneath the list there are three buttons, titled **Install...**, **Delete...** and **All**.  The **All** button allows you to quickly enable or disable all your CSLs at once.  The **Delete...** button becomes available when you have a CSL selected and when clicked, after a confirmation, it will delete that CSL.  The **Install...** button is used to install a CSL you have downloaded from the Internet.  For example, from the [Download Manager at X-Plane.org](http://forums.x-plane.org/index.php?autocom=downloads).  To install a new CSL, do the following:
 
-1 Download the zip file containing the CSL
-1 In XAM, click **Install...** on the CSL screen
-1 XAM will ask you to locate the zip file, so navigate to where you downloaded it and select it
-1 XAM will unzip the file and examine it to check whether it really is a CSL.  If it fails this check, a warning message will appear, otherwise the CSL will be installed and the list will refresh
+1. Download the zip file containing the CSL
+1. In XAM, click **Install...** on the CSL screen
+1. XAM will ask you to locate the zip file, so navigate to where you downloaded it and select it
+1. XAM will unzip the file and examine it to check whether it really is a CSL.  If it fails this check, a warning message will appear, otherwise the CSL will be installed and the list will refresh
 
  
