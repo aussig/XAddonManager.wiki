@@ -32,7 +32,7 @@ Beneath this is the main area of the window, organised into either 3 or 4 tabs d
 
 ## Custom Scenery Packages
 
-![Scenery Packages Tab Screenshot](https://raw.githubusercontent.com/wiki/aussig/XAddonManager/images/Scenery Packages.png)
+![Scenery Packages Tab Screenshot](https://raw.githubusercontent.com/wiki/aussig/XAddonManager/images/Scenery%20Packages.png)
 
 This is the tab that is always first selected when you launch XAM.  At the top is displayed a list of all your Custom Scenery Packages, and at the bottom these scenery packages are plotted on a world map.  The list also contains a number of additional columns, which show extra information about each Scenery Package.  The information in the columns is as follows:
 
