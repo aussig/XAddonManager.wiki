@@ -105,7 +105,7 @@ Beneath the list there are three buttons, titled **Install...**, **Delete...** a
 
 ![CSLs Tab Screenshot](https://raw.githubusercontent.com/wiki/aussig/XAddonManager/images/CSLs.png)
 
-CSL (Common Shared Library) packages are collections of aircraft used when flying online, to allow the correct display of other people's aircraft.  This panel will only appear if you have the [http://xivap.linuxpunk.org/index.php/Download X-Ivap X-Plane plugin] installed.  The list contains two columns, as follows:
+CSL (Common Shared Library) packages are collections of aircraft used when flying online, to allow the correct display of other people's aircraft.  This panel will only appear if you have the [X-IvAp X-Plane plugin](https://www.ivao.aero/softdev/X-IvAp/download.htm) installed.  The list contains two columns, as follows:
 
 | Column Title | Description |
 |--------------|-------------|
