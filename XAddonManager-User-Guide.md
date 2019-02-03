@@ -18,6 +18,8 @@ There will be a utility included with your distro for extracting gzipped tarball
 
 # First Run
 
+**NOTE THAT BECAUSE OF THE SIZE OF THE GLOBAL AIRPORTS PACKAGE NOWADAYS, IT CAN TAKE A LONG TIME FOR THE APPLICATION TO START. I AM LOOKING AT IMPROVING THIS, BUT FOR THE MOMENT YOU WILL NEED TO BE PATIENT**
+
 The first time you run XAM, the software will ask you to locate your X-Plane folder.  In Windows, this is likely to be `C:\Program Files\X-Plane` or `C:\Program Files\X-System` or similar. On the Mac, it is likely to be `X-Plane` or `X-System` in your `Applications` folder. Note that the X-Plane folder may have the version appended (e.g. `X-Plane 8.50`).  If you choose a folder that XAM doesn't think is an X-Plane folder, you will get a warning and be asked to choose another folder. 
 
 XAM will remember the folder you choose for the next time you run the application.
